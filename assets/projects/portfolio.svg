@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+<rect width="800" height="340" rx="22" fill="#06231c"/>
+<rect x="0" y="0" width="14" height="340" fill="#38bdf8"/>
+<circle cx="690" cy="52" r="5" fill="#38bdf8" opacity="0.25"/><circle cx="724" cy="52" r="5" fill="#38bdf8" opacity="0.37"/><circle cx="758" cy="52" r="5" fill="#38bdf8" opacity="0.49"/><circle cx="690" cy="86" r="5" fill="#38bdf8" opacity="0.61"/><circle cx="724" cy="86" r="5" fill="#38bdf8" opacity="0.73"/><circle cx="758" cy="86" r="5" fill="#38bdf8" opacity="0.85"/><circle cx="690" cy="120" r="5" fill="#38bdf8" opacity="0.97"/><circle cx="724" cy="120" r="5" fill="#38bdf8" opacity="1.0899999999999999"/><circle cx="758" cy="120" r="5" fill="#38bdf8" opacity="1.21"/>
+<text x="52" y="96" font-family='Segoe UI',Helvetica,Arial,sans-serif font-size="40" font-weight="800" fill="#f2fbf7">Portfolio</text>
+<text x="52" y="158" font-family='Segoe UI',Helvetica,Arial,sans-serif font-size="25" fill="#bfe9d8">Biotechnology meets computing:</text>
+<text x="52" y="196" font-family='Segoe UI',Helvetica,Arial,sans-serif font-size="25" fill="#bfe9d8">projects, background and contact in one place</text>
+<rect x="52" y="248" width="530" height="42" rx="21" fill="#0b3d2e" stroke="#38bdf8"/>
+<text x="72" y="276" font-family='Segoe UI',Helvetica,Arial,sans-serif font-size="19" fill="#38bdf8">HTML · CSS · JavaScript · GitHub Pages</text>
+</svg>
