@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="231" viewBox="0 0 440 231"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071410"/><stop offset="1" stop-color="#0a2233"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0ea5a4"/><stop offset="1" stop-color="#2ee6a8"/></linearGradient>
+<linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".07"/></pattern>
+</defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SF Mono','JetBrains Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2s .8s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(.6);opacity:.6}50%{transform:scale(1.35);opacity:.2}}
+.role{opacity:0;animation:role 9s infinite both}
+@keyframes role{0%{opacity:0;transform:translateY(8px)}6%{opacity:1;transform:none}30%{opacity:1}35%,100%{opacity:0}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.flow{animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-10}}
+</style><rect width="440" height="231" rx="12" fill="url(#bg)"/><rect width="440" height="231" rx="12" fill="url(#dots)"/><rect x=".5" y=".5" width="439" height="230" rx="12" fill="none" stroke="#1d3a4a"/>
+<text class="m" x="22" y="30" font-size="11.5" fill="#2ee6a8" letter-spacing="1">OPEN TO COLLABORATE</text>
+<text x="22" y="72" font-size="30" font-weight="700" fill="#2ee6a8">Remote</text>
+<text class="m" x="22" y="92" font-size="11" fill="#8fb0a4">internships &amp; research</text>
+<text x="150" y="72" font-size="30" font-weight="700" fill="#38bdf8">2</text>
+<text class="m" x="150" y="92" font-size="11" fill="#8fb0a4">degrees in progress</text>
+<g class="float"><line x1="362" y1="26" x2="362" y2="26" stroke="#155e4b" stroke-width="2"/><line x1="380" y1="38" x2="344" y2="38" stroke="#155e4b" stroke-width="2"/><line x1="376" y1="51" x2="348" y2="51" stroke="#155e4b" stroke-width="2"/><line x1="355" y1="63" x2="369" y2="63" stroke="#155e4b" stroke-width="2"/><line x1="342" y1="75" x2="382" y2="75" stroke="#155e4b" stroke-width="2"/><line x1="353" y1="87" x2="371" y2="87" stroke="#155e4b" stroke-width="2"/><line x1="375" y1="100" x2="349" y2="100" stroke="#155e4b" stroke-width="2"/><line x1="381" y1="112" x2="343" y2="112" stroke="#155e4b" stroke-width="2"/><polyline class="draw" points="362,26 380,38 376,51 355,63 342,75 353,87 375,100 381,112" fill="none" stroke="#2ee6a8" stroke-width="2.5"/><circle cx="362" cy="26" r="4" fill="#2ee6a8"/><circle cx="380" cy="38" r="4" fill="#2ee6a8"/><circle cx="376" cy="51" r="4" fill="#2ee6a8"/><circle cx="355" cy="63" r="4" fill="#2ee6a8"/><circle cx="342" cy="75" r="4" fill="#2ee6a8"/><circle cx="353" cy="87" r="4" fill="#2ee6a8"/><circle cx="375" cy="100" r="4" fill="#2ee6a8"/><circle cx="381" cy="112" r="4" fill="#2ee6a8"/><polyline class="draw" points="362,26 344,38 348,51 369,63 382,75 371,87 349,100 343,112" fill="none" stroke="#38bdf8" stroke-width="2.5"/><circle cx="362" cy="26" r="4" fill="#38bdf8"/><circle cx="344" cy="38" r="4" fill="#38bdf8"/><circle cx="348" cy="51" r="4" fill="#38bdf8"/><circle cx="369" cy="63" r="4" fill="#38bdf8"/><circle cx="382" cy="75" r="4" fill="#38bdf8"/><circle cx="371" cy="87" r="4" fill="#38bdf8"/><circle cx="349" cy="100" r="4" fill="#38bdf8"/><circle cx="343" cy="112" r="4" fill="#38bdf8"/></g>
+<line x1="22" y1="128" x2="418" y2="128" stroke="#1d3a4a"/>
+<text x="22" y="154" font-size="16" font-weight="600" fill="#e6f4ee">Work with me</text>
+<text x="22" y="176" font-size="12" fill="#8fb0a4">Bioinformatics, research, data science and</text>
+<text x="22" y="195" font-size="12" fill="#8fb0a4">scientific writing. Email or LinkedIn —</text>
+<text x="22" y="214" font-size="12" fill="#8fb0a4">links at the top of this profile.</text>
+</svg>
