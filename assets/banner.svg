@@ -21,9 +21,9 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .flow{animation:flow 1s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-10}}
 </style><rect width="1000" height="300" rx="18" fill="url(#bg)"/><rect width="1000" height="300" rx="18" fill="url(#dots)"/><rect x=".5" y=".5" width="999" height="299" rx="18" fill="none" stroke="#1d3a4a"/>
-<text class="m" x="60" y="66" font-size="14" fill="#2ee6a8">~/ishan-kundu&nbsp;&nbsp;$&nbsp;&nbsp;whoami</text>
+<text class="m" x="60" y="66" font-size="14" fill="#2ee6a8">~/ishan-kundu&#160;&#160;$&#160;&#160;whoami</text>
 <text x="60" y="130" font-size="58" font-weight="700" fill="#e6f4ee" letter-spacing="-1">Ishan Kundu</text>
-<text class="role" style="animation-delay:0s" x="60" y="182" font-size="23" fill="#7dd3c8">Sequences&nbsp;&nbsp;→&nbsp;&nbsp;data&nbsp;&nbsp;→&nbsp;&nbsp;discovery</text>
+<text class="role" style="animation-delay:0s" x="60" y="182" font-size="23" fill="#7dd3c8">Sequences&#160;&#160;→&#160;&#160;data&#160;&#160;→&#160;&#160;discovery</text>
 <text class="role" style="animation-delay:3s" x="60" y="182" font-size="23" fill="#7dd3c8">Biology, modelled honestly</text>
 <text class="role" style="animation-delay:6s" x="60" y="182" font-size="23" fill="#7dd3c8">Science, taught clearly</text>
 <text class="m" x="60" y="218" font-size="13.5" fill="#8fb0a4">Python · Biopython · scikit-learn · pandas · Streamlit</text>
