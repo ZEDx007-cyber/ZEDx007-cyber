@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ishan Kundu: sequences, data, discovery. B.Tech Biotechnology + BCA, New Delhi, open to remote internships." width="100%"/>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg"/>
+    <img src="assets/banner.svg" alt="Ishan Kundu: sequences, data, discovery. B.Tech Biotechnology + BCA, New Delhi, open to remote internships." width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -30,7 +33,10 @@ class Ishan:
 ### How I work
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Pipeline: retrieve records, clean FASTA, extract features, model, explain" width="100%"/>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/pipeline-mobile.svg"/>
+    <img src="assets/pipeline.svg" alt="Pipeline: retrieve records, clean FASTA, extract features, model, explain" width="100%"/>
+  </picture>
 </p>
 
 <br/>
@@ -38,10 +44,12 @@ class Ishan:
 ### Things I've built
 
 <p align="center">
-  <a href="https://github.com/ZEDx007-cyber/DNA-Coding-Region-Predictor"><img src="assets/projects/dna.svg" alt="DNA Coding Region Predictor: search NCBI/ENA, train on labelled FASTA, predict coding vs non-coding" width="400"/></a>
+  <a href="https://github.com/ZEDx007-cyber/DNA-Coding-Region-Predictor"><img src="assets/projects/dna.svg" alt="DNA Coding Region Predictor: 36 demo sequences, NCBI/ENA archives, coding vs non-coding classifier" width="400"/></a>
   <a href="https://www.youtube.com/@EduCadetCore"><img src="assets/projects/educadet.svg" alt="EduCadet Core: education channel for Biology, Science, Computers and Coding" width="400"/></a>
-  <a href="https://github.com/ZEDx007-cyber/portfolio"><img src="assets/projects/portfolio.svg" alt="Portfolio: biotechnology meets computing, projects and contact" width="400"/></a>
+  <a href="https://github.com/ZEDx007-cyber/portfolio"><img src="assets/projects/portfolio.svg" alt="Portfolio: hand-built static site, live on GitHub Pages" width="400"/></a>
   <a href="https://github.com/ZEDx007-cyber/niu-landing-page"><img src="assets/projects/niu.svg" alt="NIU Landing Page: responsive university landing-page concept, unofficial student project" width="400"/></a>
+  <img src="assets/projects/next.svg" alt="Next to publish: hosted live demo of the DNA predictor" width="400"/>
+  <a href="https://www.linkedin.com/in/ishan-kundu-biotech/"><img src="assets/projects/collab.svg" alt="Open to collaborate: remote internships and research" width="400"/></a>
 </p>
 
 <br/>
@@ -51,7 +59,7 @@ class Ishan:
 | Area | Tools | Used for |
 |---|---|---|
 | Bioinformatics | Python, Biopython, NCBI E-utilities, ENA APIs | Retrieving nucleotide records, parsing FASTA, sequence features |
-| Data & ML | pandas, NumPy, scikit-learn | Cleaning biological datasets, baseline models, evaluation |
+| Data & ML | pandas, NumPy, scikit-learn | Cleaning biological datasets, baseline models, honest evaluation |
 | Apps & web | Streamlit, HTML, CSS, JavaScript | Browser tools and portfolio sites anyone can open |
 | Foundations | C, Git & GitHub | Coursework, version control, open-source projects |
 
@@ -62,17 +70,25 @@ class Ishan:
 **IBM Data Science Professional Certificate** specialization, Coursera · *2026* — [verify](https://coursera.org/verify/specialization/LPHG8N2LJ3EN)<br/>
 Data science foundations through to applied machine learning, completed alongside two degrees.
 
-**Senior NCC Cadet** · National Cadet Corps<br/>
-Discipline, leadership and drill — including All India Thal Sena Camp selection.
-
-**Campus Ambassador** · Internshala<br/>
-Representing student opportunities and internships on campus.
-
 **Creator** · [EduCadet Core](https://www.youtube.com/@EduCadetCore)<br/>
 Teaching Biology, Science, Computers and Coding with diagrams and step-by-step explanations.
 
 <br/>
 
+### Beyond code
+
+- **Senior NCC Cadet**, National Cadet Corps — discipline, leadership and drill, including All India Thal Sena Camp selection
+- **Campus Ambassador**, Internshala — representing student opportunities and internships on campus
+- **Two degrees at once** — B.Tech Biotechnology at NIU alongside a BCA at Manipal University Jaipur
+
+<br/>
+
+### Activity
+
 <p align="center">
-  <sub>Banner, pipeline and project cards are hand-built SVGs in this repo · <a href="https://shields.io">shields.io</a> badges</sub>
+  <img src="assets/github-activity.svg" alt="GitHub activity summary" width="100%"/>
+</p>
+
+<p align="center">
+  <sub>Banner, pipeline and project art are hand-built animated SVGs in this repo · <a href="https://shields.io">shields.io</a> badges</sub>
 </p>
