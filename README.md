@@ -9,6 +9,7 @@
   <a href="mailto:ishankun2006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/ishan-kundu-biotech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://zedx007-cyber.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-06231c?style=for-the-badge&logo=githubpages&logoColor=2ee6a8" alt="Portfolio"/></a>
+    <a href="https://dev.to/zedx007cyber"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to"/></a>
   <a href="https://www.youtube.com/@EduCadetCore"><img src="https://img.shields.io/badge/EduCadet%20Core-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="EduCadet Core on YouTube"/></a>
 </p>
 
