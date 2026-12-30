@@ -61,8 +61,8 @@ class Ishan:
 
 | Project | What it is | Language | Last updated |
 |---|---|---|---|
+| [DNA-Coding-Region-Predictor](https://github.com/ZEDx007-cyber/DNA-Coding-Region-Predictor) | Educational bioinformatics app: search NCBI/ENA nucleotide records, train a coding vs non-coding classifier from labelled FASTA, and predict sequence labels with CSV export. Python + Streamlit. | Python | 30 Dec 2026 |
 | [video-to-ascii-art](https://github.com/ZEDx007-cyber/video-to-ascii-art) | Turn any MP4 into moving ASCII art in your terminal (Python + OpenCV). Bring your own video — sample ASCII output included. | Python | 27 Dec 2026 |
-| [DNA-Coding-Region-Predictor](https://github.com/ZEDx007-cyber/DNA-Coding-Region-Predictor) | Educational bioinformatics app: search NCBI/ENA nucleotide records, train a coding vs non-coding classifier from labelled FASTA, and predict sequence labels with CSV export. Python + Streamlit. | Python | 27 Dec 2026 |
 | [portfolio](https://github.com/ZEDx007-cyber/portfolio) | Personal portfolio of Ishan Kundu — biotechnology meets computing. Projects, background and contact, built with plain HTML, CSS and JavaScript. | CSS | 27 Dec 2026 |
 | [niu-landing-page](https://github.com/ZEDx007-cyber/niu-landing-page) | Responsive landing-page concept for Noida International University (unofficial student project), built with HTML, CSS and JavaScript. | HTML | 27 Dec 2026 |
 
